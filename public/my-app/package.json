@@ -30,5 +30,10 @@
     "not dead",
     "not ie <= 11",
     "not op_mini all"
-  ]
+  ],
+  "overrides": {
+    "react-scripts": {
+      "fsevents": "1.2.13"
+    }
+  }
 }
